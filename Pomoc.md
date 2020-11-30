@@ -51,3 +51,5 @@ _k - Pole Kilofa_
 **Pomoc - przenosi na stronę pomocy**
 
 ***
+
+_Seria DarkSeries została stworzona przez zespół MineDrwal Design|Hiro#3301 i zabrania się przywłaszczenia programu na sprzedaż_
