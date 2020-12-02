@@ -2,7 +2,7 @@
 
 ***
 
-![](https://user-images.githubusercontent.com/66917414/100661529-e3146980-3353-11eb-82b7-b75686fec798.png)
+![](https://user-images.githubusercontent.com/66917414/100909267-c64f7180-34cc-11eb-918f-9ce4f6f5b861.png)
 
 ***
 
@@ -10,15 +10,45 @@
 
 ***
 
-![](https://user-images.githubusercontent.com/66917414/100909399-f565e300-34cc-11eb-9c6a-c7b01c961ff9.png)
+![](https://user-images.githubusercontent.com/66917414/100660381-3dacc600-3352-11eb-8457-3c9513632570.png)
 
-**Po Włączeniu Program Uruchomi się jako Ukryty, w Pasku Zadań**
+**Suwakiem kontrolujemy ilość kliknięć na sekundę**
 
 ***
 
-![](https://user-images.githubusercontent.com/66917414/100909517-23e3be00-34cd-11eb-86ca-b553399add68.png)
+![](https://user-images.githubusercontent.com/66917414/100660746-bdd32b80-3352-11eb-9a00-6da241096468.png)
 
-**Kilając Prawym Przyciskiem, Otwiera się Menu**
+**Wybieramy na który przycisk mamy makro**
+
+***
+
+![](https://user-images.githubusercontent.com/66917414/100660748-bf045880-3352-11eb-851c-171971c9018f.png)
+
+**Wlanczanie - Bind na włączanie/wyłączanie skryptu**
+
+**Kilof - Bind przełączający na kilof**
+
+**Wędka - Bind przełączający na wędkę**
+
+***
+
+![](https://user-images.githubusercontent.com/66917414/100660754-c166b280-3352-11eb-95d9-38e7b8f3fd8e.png)
+
+**W wyznaczonych polach wpisujemy:**
+
+_m - Pole Miecza_
+
+_w - Pole Wędki_
+
+_k - Pole Kilofa_
+
+***
+
+![](https://user-images.githubusercontent.com/66917414/100660767-c4fa3980-3352-11eb-9ed3-d702b426daa1.png)
+
+**More From DarkSeries - przenosi na stronę pobierania**
+
+**Pomoc - przenosi na stronę pomocy**
 
 ***
 
