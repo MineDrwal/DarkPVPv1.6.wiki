@@ -2,7 +2,7 @@
 
 ***
 
-![](https://user-images.githubusercontent.com/66917414/100909267-c64f7180-34cc-11eb-918f-9ce4f6f5b861.png)
+![](https://user-images.githubusercontent.com/66917414/100661529-e3146980-3353-11eb-82b7-b75686fec798.png)
 
 ***
 
